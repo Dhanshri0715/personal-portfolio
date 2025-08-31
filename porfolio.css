@@ -1,0 +1,154 @@
+/* Theme variables (light by default) */
+:root {
+  --bg: #ffffff;
+  --text: #111111;
+  --accent: #de3907;
+  --card-bg: #f5f5f5;
+}
+
+/* Dark mode variables */
+body.dark {
+  --bg: #121212;
+  --text: #eeeeee;
+  --accent: #ad250d;
+  --card-bg: #1f1f1f;
+}
+
+/* General page styling */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  scroll-behavior: smooth;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Header styles */
+header {
+  background: var(--accent);
+  color: white;
+  padding: 10px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Container holds logo and nav */
+.container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Navigation menu */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 12px;
+}
+
+/* Highlight active link */
+nav a.active,
+nav a:hover {
+  background: white;
+  color: var(--accent);
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+/* Theme toggle button */
+#theme-toggle {
+  background: transparent;
+  border: none;
+  font-size: 1.2em;
+  cursor: pointer;
+  color: white;
+}
+
+/* Section styling */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* Profile image on homepage */
+.profile-pic {
+  width: 200px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+/* Project section grid */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(40px, 0Sfr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Project card design */
+.project-card {
+  background: var(--card-bg);
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s, background 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  background: var(--accent);
+  color: white;
+}
+
+/* Contact form styling */
+form {
+  max-width: 250px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  font-size: 1em;
+}
+
+button {
+  background: var(--accent);
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Footer styling */
+footer {
+  background: var(--accent);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* Responsive nav for mobile */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
